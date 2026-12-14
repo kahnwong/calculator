@@ -58,7 +58,7 @@ function toggleLeftDrawer() {
 }
 
 // analytics
-if (process.env.NODE_ENV != 'development') {
+if (import.meta.env.PROD) {
   const analyticsScript = document.createElement('script')
   analyticsScript.setAttribute('defer', '')
   analyticsScript.setAttribute('src', 'https://umami.karnwong.me/script.js')
