@@ -27,7 +27,7 @@
     "@quasar/app-vite": "^3.10.4",
     "@types/node": "^26.6.12",
     "autoprefixer": "^10.7.1",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.97.0",
     "postcss": "^8.5.35",
     "typescript": "~6.0.3",
@@ -40,6 +40,6 @@
     "npm": ">= 6.13.4",
     "yarn": "^4.0.0"
   },
-  "packageManager": "yarn@4.18.0",
+  "packageManager": "yarn@4.19.0",
   "productName": "Calculator"
 }
